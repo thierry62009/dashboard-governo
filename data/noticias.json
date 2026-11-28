@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-27T18:01:39-03:00",
+  "gerado_em": "2026-11-28T16:53:20-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,18 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-11-27T18:01:39-03:00",
+      "extraido_em": "2026-11-28T16:53:20-03:00",
       "itens": [
+        {
+          "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+          "data": "2026-11-28T13:19:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso"
+        },
+        {
+          "titulo": "Interdição fraudulenta de idoso pode levar à perda de herança",
+          "data": "2026-11-28T08:07:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca"
+        },
         {
           "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
           "data": "2026-11-27T17:41:00-03:00",
@@ -26,16 +36,6 @@
           "titulo": "Lula garante benefícios em novo governo, mas defende revisão",
           "data": "2026-11-27T14:01:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-governo-mas-defende-revisao"
-        },
-        {
-          "titulo": "Lula e Cleitinho debatem negociação de dívida de Minas Gerais",
-          "data": "2026-11-26T17:31:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais"
-        },
-        {
-          "titulo": "Com 40 anos na política, Benedita abriu caminhos para mulheres negras",
-          "data": "2026-11-26T15:44:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/com-40-anos-na-politica-benedita-abriu-caminhos-para-mulheres-negras"
         }
       ]
     }
