@@ -10,11 +10,11 @@
     "fonte_sigla": "BCB/SGS",
     "licenca": "ODbL (Open Database License) - exige citação da fonte",
     "url_licenca": "https://opendatacommons.org/licenses/odbl/",
-    "url_fonte": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023&dataFinal=02/12/2026",
+    "url_fonte": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023&dataFinal=03/12/2026",
     "url_pagina": "https://dadosabertos.bcb.gov.br/dataset/1-taxa-de-cambio---livre---dolar-americano-venda---diario",
     "observacao": "Série diária: o gráfico mostra o valor do último dia disponível de cada mês."
   },
-  "extraido_em": "2026-12-02T07:39:37-03:00",
+  "extraido_em": "2026-12-03T11:57:07-03:00",
   "dados": [
     {
       "data": "2023-01",
@@ -253,8 +253,8 @@
     },
     {
       "data": "2026-12",
-      "valor": 5.5686,
-      "dia": "2026-12-01"
+      "valor": 5.5912,
+      "dia": "2026-12-02"
     }
   ]
 }
