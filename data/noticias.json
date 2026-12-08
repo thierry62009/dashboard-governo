@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07T22:47:35-03:00",
+  "gerado_em": "2026-12-08T20:27:33-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,23 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-07T22:47:35-03:00",
+      "extraido_em": "2026-12-08T20:27:33-03:00",
       "itens": [
+        {
+          "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
+          "data": "2026-12-08T18:14:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+        },
+        {
+          "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
+          "data": "2026-12-08T16:35:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boulos-defende-orcamento-participativo-nacional-partir-de-2027"
+        },
+        {
+          "titulo": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
+          "data": "2026-12-08T09:28:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca"
+        },
         {
           "titulo": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
           "data": "2026-12-06T15:24:00-03:00",
@@ -21,21 +36,6 @@
           "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
           "data": "2026-12-06T14:27:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato"
-        },
-        {
-          "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
-          "data": "2026-12-06T13:51:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line"
-        },
-        {
-          "titulo": "Sete municípios têm eleições suplementares neste domingo",
-          "data": "2026-12-06T12:11:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
-        },
-        {
-          "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
-          "data": "2026-12-05T19:05:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp"
         }
       ]
     }
