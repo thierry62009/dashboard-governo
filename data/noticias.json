@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T02:42:54-03:00",
+  "gerado_em": "2026-12-13T01:16:03-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,23 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-12T02:42:54-03:00",
+      "extraido_em": "2026-12-13T01:16:03-03:00",
       "itens": [
+        {
+          "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+          "data": "2026-12-12T13:46:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+        },
+        {
+          "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
+          "data": "2026-12-12T13:26:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
+        },
+        {
+          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+          "data": "2026-12-12T13:06:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
+        },
         {
           "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
           "data": "2026-12-11T20:08:00-03:00",
@@ -21,21 +36,6 @@
           "titulo": "Limite de repasse para estados e municípios fica fora do ajuste fiscal",
           "data": "2026-12-11T15:35:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
-        },
-        {
-          "titulo": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
-          "data": "2026-12-11T10:22:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs"
-        },
-        {
-          "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
-          "data": "2026-12-10T21:39:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal"
-        },
-        {
-          "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
-          "data": "2026-12-10T19:40:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores"
         }
       ]
     }
