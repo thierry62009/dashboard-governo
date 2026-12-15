@@ -10,10 +10,10 @@
     "fonte_sigla": "BCB/SGS",
     "licenca": "ODbL (Open Database License) - exige citação da fonte",
     "url_licenca": "https://opendatacommons.org/licenses/odbl/",
-    "url_fonte": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=01/01/2023&dataFinal=14/12/2026",
+    "url_fonte": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados?formato=json&dataInicial=01/01/2023&dataFinal=15/12/2026",
     "url_pagina": "https://dadosabertos.bcb.gov.br/dataset/4513-divida-liquida-do-setor-publico--pib---total---setor-publico-consolidado"
   },
-  "extraido_em": "2026-12-14T00:42:43-03:00",
+  "extraido_em": "2026-12-15T06:58:39-03:00",
   "dados": [
     {
       "data": "2023-01",
@@ -105,7 +105,7 @@
     },
     {
       "data": "2024-11",
-      "valor": 60.99
+      "valor": 61.0
     },
     {
       "data": "2024-12",
@@ -113,91 +113,91 @@
     },
     {
       "data": "2025-01",
-      "valor": 60.96
+      "valor": 60.93
     },
     {
       "data": "2025-02",
-      "valor": 61.13
+      "valor": 61.05
     },
     {
       "data": "2025-03",
-      "valor": 61.3
+      "valor": 61.18
     },
     {
       "data": "2025-04",
-      "valor": 61.25
+      "valor": 61.12
     },
     {
       "data": "2025-05",
-      "valor": 61.71
+      "valor": 61.57
     },
     {
       "data": "2025-06",
-      "valor": 62.6
+      "valor": 62.44
     },
     {
       "data": "2025-07",
-      "valor": 63.41
+      "valor": 63.22
     },
     {
       "data": "2025-08",
-      "valor": 64.05
+      "valor": 63.81
     },
     {
       "data": "2025-09",
-      "valor": 64.57
+      "valor": 64.28
     },
     {
       "data": "2025-10",
-      "valor": 64.69
+      "valor": 64.35
     },
     {
       "data": "2025-11",
-      "valor": 65.18
+      "valor": 64.81
     },
     {
       "data": "2025-12",
-      "valor": 65.24
+      "valor": 64.84
     },
     {
       "data": "2026-01",
-      "valor": 64.94
+      "valor": 64.53
     },
     {
       "data": "2026-02",
-      "valor": 65.46
+      "valor": 65.04
     },
     {
       "data": "2026-03",
-      "valor": 66.67
+      "valor": 66.24
     },
     {
       "data": "2026-04",
-      "valor": 67.13
+      "valor": 66.68
     },
     {
       "data": "2026-05",
-      "valor": 67.89
+      "valor": 67.42
     },
     {
       "data": "2026-06",
-      "valor": 68.49
+      "valor": 68.01
     },
     {
       "data": "2026-07",
-      "valor": 69.11
+      "valor": 68.63
     },
     {
       "data": "2026-08",
-      "valor": 69.32
+      "valor": 68.87
     },
     {
       "data": "2026-09",
-      "valor": 70.0
+      "valor": 69.59
     },
     {
       "data": "2026-10",
-      "valor": 69.7
+      "valor": 69.34
     }
   ]
 }
