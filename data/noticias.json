@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T02:51:27-03:00",
+  "gerado_em": "2026-12-16T17:58:14-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,13 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-16T02:51:27-03:00",
+      "extraido_em": "2026-12-16T17:58:14-03:00",
       "itens": [
+        {
+          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+          "data": "2026-12-16T16:07:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial"
+        },
         {
           "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
           "data": "2026-12-12T13:46:00-03:00",
@@ -31,11 +36,6 @@
           "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
           "data": "2026-12-11T20:08:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
-        },
-        {
-          "titulo": "Limite de repasse para estados e municípios fica fora do ajuste fiscal",
-          "data": "2026-12-11T15:35:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
         }
       ]
     }
