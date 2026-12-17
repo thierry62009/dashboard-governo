@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T17:58:14-03:00",
+  "gerado_em": "2026-12-17T14:52:02-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,32 +10,32 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-16T17:58:14-03:00",
+      "extraido_em": "2026-12-17T14:52:02-03:00",
       "itens": [
         {
-          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-          "data": "2026-12-16T16:07:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial"
+          "titulo": "TSE aprova registro de federação partidária formada por PSB e PDT",
+          "data": "2026-12-17T11:27:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt"
         },
         {
-          "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-          "data": "2026-12-12T13:46:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+          "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+          "data": "2026-12-17T11:15:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa"
         },
         {
-          "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
-          "data": "2026-12-12T13:26:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
+          "titulo": "Câmara aprova PL que proíbe recusa de abertura de conta a políticos",
+          "data": "2026-12-16T20:27:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos"
         },
         {
-          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "data": "2026-12-12T13:06:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
+          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+          "data": "2026-12-16T20:06:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao"
         },
         {
-          "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
-          "data": "2026-12-11T20:08:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
+          "titulo": "Câmara aprova regras para produção e venda de suplementos alimentares",
+          "data": "2026-12-16T19:01:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares"
         }
       ]
     }
