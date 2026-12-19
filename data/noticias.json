@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T14:40:37-03:00",
+  "gerado_em": "2026-12-19T13:56:59-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,32 +10,32 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-18T14:40:37-03:00",
+      "extraido_em": "2026-12-19T13:56:59-03:00",
       "itens": [
+        {
+          "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+          "data": "2026-12-18T22:59:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
+        },
+        {
+          "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+          "data": "2026-12-18T16:45:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime"
+        },
+        {
+          "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
+          "data": "2026-12-18T15:43:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo"
+        },
+        {
+          "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
+          "data": "2026-12-18T15:36:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel"
+        },
         {
           "titulo": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
           "data": "2026-12-18T14:24:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo"
-        },
-        {
-          "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
-          "data": "2026-12-18T12:41:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados"
-        },
-        {
-          "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-          "data": "2026-12-17T22:41:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
-        },
-        {
-          "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
-          "data": "2026-12-17T20:31:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores"
-        },
-        {
-          "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
-          "data": "2026-12-17T19:53:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia"
         }
       ]
     }
