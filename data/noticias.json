@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T13:56:59-03:00",
+  "gerado_em": "2026-12-20T14:08:11-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,18 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-19T13:56:59-03:00",
+      "extraido_em": "2026-12-20T14:08:11-03:00",
       "itens": [
+        {
+          "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+          "data": "2026-12-20T13:36:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
+        },
+        {
+          "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+          "data": "2026-12-20T11:48:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais"
+        },
         {
           "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
           "data": "2026-12-18T22:59:00-03:00",
@@ -26,16 +36,6 @@
           "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
           "data": "2026-12-18T15:43:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo"
-        },
-        {
-          "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
-          "data": "2026-12-18T15:36:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel"
-        },
-        {
-          "titulo": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
-          "data": "2026-12-18T14:24:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo"
         }
       ]
     }
