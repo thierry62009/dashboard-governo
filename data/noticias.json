@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T16:10:53-03:00",
+  "gerado_em": "2026-12-23T15:59:08-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,18 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-22T16:10:53-03:00",
+      "extraido_em": "2026-12-23T15:59:08-03:00",
       "itens": [
+        {
+          "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
+          "data": "2026-12-23T15:36:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia"
+        },
+        {
+          "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
+          "data": "2026-12-23T12:56:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
+        },
         {
           "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
           "data": "2026-12-22T12:43:00-03:00",
@@ -26,16 +36,6 @@
           "titulo": "Recesso parlamentar começa nesta quarta-feira",
           "data": "2026-12-22T11:39:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira"
-        },
-        {
-          "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-          "data": "2026-12-21T22:10:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta"
-        },
-        {
-          "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-          "data": "2026-12-21T20:18:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty"
         }
       ]
     }
