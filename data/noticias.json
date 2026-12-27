@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T14:36:19-03:00",
+  "gerado_em": "2026-12-27T14:57:39-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,13 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-26T14:36:19-03:00",
+      "extraido_em": "2026-12-27T14:57:39-03:00",
       "itens": [
+        {
+          "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+          "data": "2026-12-26T14:51:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres"
+        },
         {
           "titulo": "GDF cria estatal para administrar reestruturação do BRB",
           "data": "2026-12-25T12:01:00-03:00",
@@ -31,11 +36,6 @@
           "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
           "data": "2026-12-23T21:09:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb"
-        },
-        {
-          "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-          "data": "2026-12-23T19:44:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado"
         }
       ]
     }
