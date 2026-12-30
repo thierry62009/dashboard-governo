@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T16:50:42-03:00",
+  "gerado_em": "2026-12-30T20:28:20-03:00",
   "n_por_fonte": 5,
   "fontes": [
     {
@@ -10,8 +10,23 @@
       "termos": "Reprodução autorizada mediante indicação da fonte (EBC)",
       "url_termos": "https://agenciabrasil.ebc.com.br/sobre",
       "situacao": "ok",
-      "extraido_em": "2026-12-29T16:50:42-03:00",
+      "extraido_em": "2026-12-30T20:28:20-03:00",
       "itens": [
+        {
+          "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+          "data": "2026-12-30T19:51:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+        },
+        {
+          "titulo": "EBC terá programação especial para cobertura da posse e de shows",
+          "data": "2026-12-30T14:26:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows"
+        },
+        {
+          "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+          "data": "2026-12-29T19:10:00-03:00",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial"
+        },
         {
           "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
           "data": "2026-12-29T15:02:00-03:00",
@@ -21,21 +36,6 @@
           "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
           "data": "2026-12-26T14:51:00-03:00",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres"
-        },
-        {
-          "titulo": "GDF cria estatal para administrar reestruturação do BRB",
-          "data": "2026-12-25T12:01:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb"
-        },
-        {
-          "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-          "data": "2026-12-24T21:25:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets"
-        },
-        {
-          "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-          "data": "2026-12-23T21:38:00-03:00",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro"
         }
       ]
     }
